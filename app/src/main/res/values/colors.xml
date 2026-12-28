@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#07111F</color>
+    <color name="bg_mid">#0D1D30</color>
+    <color name="panel_solid">#0F2237</color>
+    <color name="text_primary">#F4F9FF</color>
+    <color name="text_secondary">#95AEC9</color>
+    <color name="text_muted">#6D89A6</color>
+    <color name="accent">#56E2D2</color>
+    <color name="accent_dark">#0B3A3A</color>
+    <color name="apk">#FFB95C</color>
+    <color name="apk_text">#21160A</color>
+    <color name="white">#FFFFFF</color>
+</resources>
